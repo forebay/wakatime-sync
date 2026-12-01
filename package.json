@@ -35,14 +35,14 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "@intisy/bayonet": "^1.8.0",
-    "@opencode-ai/plugin": "^0.15.30",
-    "@types/node": "^20.0.0",
-    "esbuild": "^0.25.12",
-    "typescript": "^5.4.0",
-    "vitest": "^2.0.0"
+    "@intisy/bayonet": "1.8.0",
+    "@opencode-ai/plugin": "0.15.31",
+    "@types/node": "20.19.43",
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3",
+    "vitest": "2.1.9"
   },
   "dependencies": {
-    "@intisy-ai/basekit": "^5.0.0"
+    "@intisy-ai/basekit": "5.0.0"
   }
 }
